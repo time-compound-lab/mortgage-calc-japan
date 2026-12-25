@@ -7,7 +7,7 @@ Time & Compound Lab の本『住宅ローン 変動金利 vs 固定金利 徹底
 ## 手に入れ方
 
 - 緑の「Code」ボタン →「Download ZIP」で、まとめて手に入ります。
-- git を使うなら：`git clone https://github.com/time-compound-lab/mortgage-variable-vs-fixed.git`
+- git を使うなら：`git clone https://github.com/time-compound-lab/mortgage-calc-japan.git`
 
 ## 動かし方
 
